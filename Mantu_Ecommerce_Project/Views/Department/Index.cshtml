@@ -1,0 +1,22 @@
+﻿@model IEnumerable<Department> 
+
+	<h2>Departments</h2>
+<a asp-controller="Department" asp-action="Create" class="btn btn-primary">Add Department</a>
+
+	<table class="table">
+		<tr>
+		<th>Name</th>
+		<th>Action</th>
+		</tr>
+
+	@foreach (var d in Model)
+	{
+		<tr>
+			<td>@d.DepartmentName</td>
+			<td>
+				<a asp-action="Edit" asp-route-id="@d.DepartmentId">Edit</a> |
+				<a asp-action="Delete" asp-route-id="@d.DepartmentId">Delete</a>
+			</td>
+		</tr>
+	}
+	</table>  

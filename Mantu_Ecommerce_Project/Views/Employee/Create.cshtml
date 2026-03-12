@@ -1,0 +1,16 @@
+﻿@model Employee
+
+<h2>Create Employee</h2>
+
+<form asp-action="Create" method="post">
+    <input asp-for="Name" class="form-control" placeholder="Name" /><br />
+    <input asp-for="Email" class="form-control" placeholder="Email" /><br />
+    <input asp-for="Salary" class="form-control" placeholder="Salary" /><br />
+
+    <select asp-for="DepartmentId" class="form-control"
+            asp-items="ViewBag.DepartmentId">
+        <option value="">--Select Department--</option>
+    </select><br />
+
+    <button class="btn btn-success">Save</button>
+</form>

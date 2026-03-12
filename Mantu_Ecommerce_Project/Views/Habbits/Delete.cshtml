@@ -1,0 +1,7 @@
+﻿@model Habbits
+
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="id" />
+    <p>Are you sure you want to delete <b>@Model.habbitName</b>?</p>
+    <button type="submit">Delete</button>
+</form>

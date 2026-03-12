@@ -1,0 +1,10 @@
+﻿@model Department 
+
+<h2>Edit Department</h2> 
+
+<form asp-action="Edit" method="post">
+	<input type="hidden" asp-for="DepartmentId" />
+	<input asp-for="DepartmentName" class="form-control" />
+	<br /> 
+	<button class="btn btn-primary">Update</button>
+</form>

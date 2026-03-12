@@ -1,0 +1,31 @@
+@model Mantu_Ecommerce_Project.Models.Menu.Menu
+
+<h2>Menu Details</h2>
+
+<div class="card">
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Name)</dt>
+            <dd class="col-sm-9">@Model.Name</dd>
+            
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Url)</dt>
+            <dd class="col-sm-9">@Model.Url</dd>
+            
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Order)</dt>
+            <dd class="col-sm-9">@Model.Order</dd>
+            
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.IsActive)</dt>
+            <dd class="col-sm-9">@(Model.IsActive ? "Yes" : "No")</dd>
+            
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.ShowInHeader)</dt>
+            <dd class="col-sm-9">@(Model.ShowInHeader ? "Yes" : "No")</dd>
+            
+            <dt class="col-sm-3">@Html.DisplayNameFor(model => model.ShowInFooter)</dt>
+            <dd class="col-sm-9">@(Model.ShowInFooter ? "Yes" : "No")</dd>
+        </dl>
+    </div>
+</div>
+
+<br />
+<a asp-area="Fosstech" asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Edit</a>
+<a asp-area="Fosstech" asp-action="Index" class="btn btn-secondary">Back to List</a>

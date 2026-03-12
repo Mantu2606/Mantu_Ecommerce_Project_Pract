@@ -1,0 +1,8 @@
+﻿@model Habbits
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="id" />
+    <label>Habbit Name</label>
+    <input asp-for="habbitName" />
+    <button type="submit">Update</button>
+</form>

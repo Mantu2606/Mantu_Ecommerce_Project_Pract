@@ -1,0 +1,21 @@
+﻿@model IEnumerable<Habbits> 
+
+	<a asp-action="Create">Add New Habbits</a> 
+
+	<table>
+		<tr>
+			<th>Habbits Name</th>
+			<th>Actions</th>
+		</tr>
+
+	@foreach(var hab in Model)
+	{
+		<tr>
+			<td>@hab.habbitName</td>
+			<td>
+				<a asp-action="Edit" asp-route-id = "@hab.id">Edit</a>
+				<a asp-action="Delete" asp-route-id ="@hab.id">Delete</a>
+			</td>
+		</tr>
+	}
+</table>

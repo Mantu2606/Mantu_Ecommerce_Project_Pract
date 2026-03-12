@@ -1,0 +1,35 @@
+@model IEnumerable<Mantu_Ecommerce_Project.Models.Menu.Menu>
+
+<h2>Menus</h2>
+<a asp-area="Fosstech" asp-controller="Menu" asp-action="Create" class="btn btn-primary">Add Menu</a>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Order</th>
+            <th>Name</th>
+            <th>URL</th>
+            <th>Show in Header</th>
+            <th>Show in Footer</th>
+            <th>Active</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var menu in Model)
+        {
+            <tr>
+                <td>@menu.Order</td>
+                <td>@menu.Name</td>
+                <td>@menu.Url</td>
+                <td>@(menu.ShowInHeader ? "Yes" : "No")</td>
+                <td>@(menu.ShowInFooter ? "Yes" : "No")</td>
+                <td>@(menu.IsActive ? "Yes" : "No")</td>
+                <td>
+                    <a asp-area="Fosstech" asp-action="Edit" asp-route-id="@menu.Id" class="btn btn-sm btn-warning">Edit</a> |
+                    <a asp-area="Fosstech" asp-action="Details" asp-route-id="@menu.Id" class="btn btn-sm btn-info">Details</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
